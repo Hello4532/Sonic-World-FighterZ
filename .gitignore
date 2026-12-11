@@ -1,0 +1,5 @@
+data/
+__pycache__/
+*.sqlite3*
+.env
+Sonic_World_FighterZ_83.html
